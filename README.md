@@ -1,34 +1,55 @@
-# Hi there, I'm Prasuk Durugkar! 👋
+<a href="https://prasukdurugkar.github.io">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="still.png">
+    <img src="opening.webp" width="100%" alt="Prasuk Durugkar, full-stack engineer. A portrait made of dots turns into a shape for each project, then back again.">
+  </picture>
+</a>
 
-Welcome to my GitHub! I'm a **MERN Stack Developer** who loves turning ideas into real-world applications. My journey in tech is fueled by a passion for coding, design, and continuous learning.
+I'm a software engineer at i2interfaces in Pune. I build web and mobile products, and tools that test AI agents.
 
-### 🔭 What I'm Working On:
-- **LegalConnect**: Building a platform that connects users with legal professionals. Full-stack development using React, Node.js, and MongoDB.
-- **Shopping GO**: A modern e-commerce site with React, Tailwind CSS, and Redux.
+**[See my portfolio](https://prasukdurugkar.github.io)**. Those dots are live there, and you can play with them.
 
-### 🌱 What I'm Learning:
-- Exploring **React Native** and **Next JS** to expand my backend skills.
-- Diving deeper into **AWS** for cloud services.
+## ForkOdds, my open-source project
 
-### 💻 My Tech Stack:
-- **Frontend**: React, Redux, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap
-- **Backend**: Node.js, Express.js, RESTful APIs
-- **Databases**: MongoDB, SQL, Firebase
-- **UI/UX**: Figma, Adobe XD
-- **Tools**: Git, GitHub, Postman, VS Code
+**How often will your AI agent do something you can't undo?**
 
-### 🛠️ Projects:
-- **[LegalConnect](#)**: A platform linking users with legal professionals.
-- **[Shopping GO](#)**: A user-friendly e-commerce site with secure checkout and order tracking.
-- **[Brainwave](https://66c46576388c85ecb2526340--ornate-faun-f45993.netlify.app/)**: A dynamic UI/UX website with stunning visuals.
+An AI agent that pays refunds can pass a hundred tests and still pay a customer twice. ForkOdds finds that rare run before your customers do, and tells you the odds.
 
-### 🎓 Certifications:
-- **Google UX Design Professional Certificate**
-- **AWS Academy Cloud Foundations**
+It works in four parts:
 
-### 📫 How to Reach Me:
-- **Email**: prasuk121@gmail.com
-- **LinkedIn**: [Prasuk Durugkar](https://www.linkedin.com/in/prasukdurugkar)
+| | |
+|---|---|
+| **Pretend** | Your agent works in a safe copy of your systems. |
+| **Fork** | Runs that get into trouble are copied, so rare failures show up sooner. |
+| **Count** | You get the odds, and an honest range around them. |
+| **Block** | A change that makes the agent worse can't ship. |
 
-### ⚡ Fun Fact:
-When I'm not coding, you might find me exploring new tech trends, tinkering with gadgets, or playing video games.
+I tested a real refund agent running on Claude Haiku 5.5. It lost money in 163 of 3,000 runs. After I added one sentence to its instructions, it lost money in 0 of 1,500.
+
+```
+pip install forkodds
+```
+
+**[Try it in your browser](https://forkodds.netlify.app)** or [read the code](https://github.com/prasukdurugkar/forkodds).
+
+## Products I work on
+
+**[Clever ATS](https://cleverats.com)** is hiring software. I took it from an empty folder to its first working version: documents, design, setup, pages and first backend.
+
+**[InfiniteInterfaces](https://infiniteinterfaces.com)** is one place for jobs, products and people. I'm the main author of its Flutter app and built its hackathon system on the web.
+
+**[ZapJobs](https://zapjobs.in)** finds work and reads your résumé for you. I'm the top contributor to its Android and iOS app.
+
+Their code is private, so [the portfolio](https://prasukdurugkar.github.io) shows how they work.
+
+## What I use
+
+**Mobile:** Flutter, Dart, Riverpod<br>
+**Web:** TypeScript, React, Next.js, Tailwind<br>
+**Backend:** Node.js, NestJS, Python, Postgres, MongoDB, Kafka, WebRTC<br>
+**AI:** Claude Code, MCP servers, sub-agents<br>
+**Shipping:** Docker, Kubernetes, GitHub Actions, Playwright
+
+## Write to me
+
+[prasuk121@gmail.com](mailto:prasuk121@gmail.com) or [LinkedIn](https://www.linkedin.com/in/prasukdurugkar/). Off work I ride, cook, and fight my way out of Bronze 3 in Valorant.
