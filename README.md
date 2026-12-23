@@ -11,18 +11,19 @@ I'm a software engineer at i2interfaces in Pune. I build web and mobile products
 
 ## ForkOdds, my open-source project
 
-**How often will your AI agent do something you can't undo?**
+**Crash tests for AI agents.**
 
-An AI agent that pays refunds can pass a hundred tests and still pay a customer twice. ForkOdds finds that rare run before your customers do, and tells you the odds.
+An AI agent can pass 100 tests and still refund one customer twice: the first refund gets no reply, so it sends the money again. ForkOdds finds that bug before a customer does.
 
-It works in four parts:
+It runs your agent in a pretend shop, cuts off the payment replies, and shows you the line to fix.
 
-- **Pretend.** Your agent works in a safe copy of your systems.
-- **Fork.** Runs that get into trouble are copied, so rare failures show up sooner.
-- **Count.** You get the odds, and an honest range around them.
-- **Block.** A change that makes the agent worse can't ship.
+| | Before the fix | After the fix |
+|---|---|---|
+| Refund sent | ₹2,400 | ₹2,400 |
+| No reply, so it sent it again | ₹2,400 | ₹0 |
+| Test days that went wrong | **3 of 60** | **0 of 60** |
 
-I tested a real refund agent running on Claude Haiku 5.5. It lost money in 163 of 3,000 runs. After I added one sentence to its instructions, it lost money in 0 of 1,500.
+<sub>The amounts are an example. The days are from a stress test with Claude Haiku 5.5, where 1 in 4 refund calls got no answer. 0 of 60 doesn't mean never.</sub>
 
 ```
 pip install forkodds
