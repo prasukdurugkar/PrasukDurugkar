@@ -17,12 +17,10 @@ An AI agent that pays refunds can pass a hundred tests and still pay a customer 
 
 It works in four parts:
 
-| | |
-|---|---|
-| **Pretend** | Your agent works in a safe copy of your systems. |
-| **Fork** | Runs that get into trouble are copied, so rare failures show up sooner. |
-| **Count** | You get the odds, and an honest range around them. |
-| **Block** | A change that makes the agent worse can't ship. |
+- **Pretend.** Your agent works in a safe copy of your systems.
+- **Fork.** Runs that get into trouble are copied, so rare failures show up sooner.
+- **Count.** You get the odds, and an honest range around them.
+- **Block.** A change that makes the agent worse can't ship.
 
 I tested a real refund agent running on Claude Haiku 5.5. It lost money in 163 of 3,000 runs. After I added one sentence to its instructions, it lost money in 0 of 1,500.
 
