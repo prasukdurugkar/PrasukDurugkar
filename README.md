@@ -15,15 +15,25 @@ I'm a software engineer at i2interfaces in Pune. I build web and mobile products
 
 An AI agent can pass 100 tests and still refund one customer twice: the first refund gets no reply, so it sends the money again. ForkOdds finds that bug before a customer does.
 
-It runs your agent in a pretend shop, cuts off the payment replies, and shows you the line to fix.
+<a href="https://prasukdurugkar.github.io/#forkodds">
+  <picture>
+    <source media="(max-width: 700px)" srcset="forkodds/pays-twice-phone.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="forkodds/pays-twice-still.webp">
+    <img src="forkodds/pays-twice.webp" width="100%" alt="Careful agents still pay twice. The agent sends a ₹2,400 refund and no answer comes back. It checks, finds none, and sends the refund again. Both go through, so the customer gets ₹4,800.">
+  </picture>
+</a>
 
-| | Before the fix | After the fix |
-|---|---|---|
-| Refund sent | ₹2,400 | ₹2,400 |
-| No reply, so it sent it again | ₹2,400 | ₹0 |
-| Test days that went wrong | **3 of 60** | **0 of 60** |
+ForkOdds runs your agent in a pretend shop, cuts off the payment replies, and shows you the line to fix.
 
-<sub>The amounts are an example. The days are from a stress test with Claude Haiku 5.5, where 1 in 4 refund calls got no answer. 0 of 60 doesn't mean never.</sub>
+<a href="https://prasukdurugkar.github.io/#forkodds">
+  <picture>
+    <source media="(max-width: 700px)" srcset="forkodds/one-line-phone.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="forkodds/one-line-still.webp">
+    <img src="forkodds/one-line.webp" width="100%" alt="A better model didn’t fix it. One line did. On days when 1 in 4 refund calls got no answer, Claude Haiku 5.5 paid somebody twice on 3 of 60 days, Claude Sonnet 5.6 on 3 of 60 and Claude Opus 5.6 on 2 of 40. With one line that gives every try the same key, Haiku did it on 0 of 60 new days.">
+  </picture>
+</a>
+
+<sub>The ₹2,400 lamp is an example. The days are from real tests with a pretend Razorpay. Only Haiku was tested again with the line, and 0 of 60 doesn’t mean never.</sub>
 
 ```
 pip install forkodds
