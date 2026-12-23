@@ -28,7 +28,7 @@ I tested a real refund agent running on Claude Haiku 5.5. It lost money in 163 o
 pip install forkodds
 ```
 
-**[Try it in your browser](https://forkodds.netlify.app)** or [read the code](https://github.com/prasukdurugkar/forkodds).
+**[Try it in your browser](https://prasukdurugkar.github.io/forkodds/)** or [read the code](https://github.com/prasukdurugkar/forkodds).
 
 ## Products I work on
 
