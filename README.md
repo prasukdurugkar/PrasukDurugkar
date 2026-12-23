@@ -1,13 +1,13 @@
 <a href="https://prasukdurugkar.github.io">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="still.png">
-    <img src="opening.webp" width="100%" alt="Prasuk Durugkar, full-stack engineer. A portrait made of dots turns into a shape for each project, then back again.">
+    <img src="opening.webp" width="100%" alt="Prasuk Durugkar, full-stack engineer. Full-page project sheets fold up into the coloured full stops of a résumé.">
   </picture>
 </a>
 
 I'm a software engineer at i2interfaces in Pune. I build web and mobile products, and tools that test AI agents.
 
-**[See my portfolio](https://prasukdurugkar.github.io)**. Those dots are live there, and you can play with them.
+**[See my portfolio](https://prasukdurugkar.github.io)**. It's a résumé where every full stop opens into a project.
 
 ## ForkOdds, my open-source project
 
